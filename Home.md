@@ -45,7 +45,7 @@ kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.
   the [Kraken 2 Website](/software/kraken2)
 - **11/02/2018 - MiniKraken2 Bracken files released**  
   As part of the Kraken2 and MiniKraken2 release, we are also releasing pre-built Bracken files that
-  are compatible with MiniKraken2. See [Downloads](#downloads) for download links and details.
+  are compatible with MiniKraken2. See [Downloads](#downloads-and-links) for download links and details.
 - **09/10/2018 - v2.0.0 release**  
   This release provides bracken-build/bracken shell scripts to check for necessary files and execute
   all Bracken steps. bracken-build is used to generate files for the database while bracken itself
@@ -61,7 +61,7 @@ kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.
   As part of the release Kraken v1.0 and minikraken updates, \[see
   [Kraken](https://github.com/dpuiu/kraken/wiki)\], we are also releasing a few pre-built kmer
   distribution files that compatible with the released minikraken databases. See
-  [Downloads](#downloads) for download links and details.
+  [Downloads](#downloads-and-links) for download links and details.
 - **1/02/2017 - Bracken paper published**  
   The Bracken paper is published online in [*PeerJ Computer Science*](https://peerj.com/articles/cs-104).
 - **8/17/2016 - v1.0.0 release**  
