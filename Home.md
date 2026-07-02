@@ -16,10 +16,10 @@ sample contains two or more near-identical species.
 different depending on the version of Kraken used. If you use Kraken 1 defaults, specify 31 as the
 kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.  
   
-[Kraken 1's Website](https://github.com/dpuiu/kraken/wiki)  
-[Kraken 2's Website](https://github.com/dpuiu/kraken2/wiki)  
+[Kraken 1's Website](https://github.com/dpuiu/kraken/)  
+[Kraken 2's Website](https://github.com/dpuiu/kraken2/)  
 [Kraken 2/Bracken Pre-Built Databases](https://benlangmead.github.io/aws-indexes/k2)  
-[KrakenTools Website](https://github.com/dpuiu/KrakenTools/wiki)
+[KrakenTools Website](https://github.com/dpuiu/KrakenTools/)
 
   
 # News
