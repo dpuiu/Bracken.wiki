@@ -116,13 +116,13 @@ minikraken users to also analyze their datasets using Bracken, we provide here B
 distribution files corresponding to each MiniKraken2 database.  
 
 - MiniKraken2_v1_8GB Files
-  - [MiniKraken2_v1_8GB 100mer distribution file](dl/minikraken2_v1/database100mers.kmer_distrib)
-  - [MiniKraken2_v1_8GB 150mer distribution file](dl/minikraken2_v1/database150mers.kmer_distrib)
-  - [MiniKraken2_v1_8GB 200mer distribution file](dl/minikraken2_v1/database200mers.kmer_distrib)
+  - [MiniKraken2_v1_8GB 100mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken2_v1/database100mers.kmer_distrib)
+  - [MiniKraken2_v1_8GB 150mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken2_v1/database150mers.kmer_distrib)
+  - [MiniKraken2_v1_8GB 200mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken2_v1/database200mers.kmer_distrib)
 - MiniKraken2 v2 8GB Files
-  - [MiniKraken2_v2_8GB 100mer distribution file](dl/minikraken2_v2/database100mers.kmer_distrib)
-  - [MiniKraken2_v2_8GB 150mer distribution file](dl/minikraken2_v2/database150mers.kmer_distrib)
-  - [MiniKraken2_v2_8GB 200mer distribution file](dl/minikraken2_v2/database200mers.kmer_distrib)
+  - [MiniKraken2_v2_8GB 100mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken2_v2/database100mers.kmer_distrib)
+  - [MiniKraken2_v2_8GB 150mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken2_v2/database150mers.kmer_distrib)
+  - [MiniKraken2_v2_8GB 200mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken2_v2/database200mers.kmer_distrib)
 
 ## MiniKraken Bracken Files for Kraken 1
 
@@ -133,14 +133,14 @@ To allow minikraken users to also analyze their
 datasets using Bracken, we provide here Bracken kmer distribution files corresponding to the
 minikraken 4GB and 8GB databases:
 
-- [Minikraken20171019 4GB 100mer distribution file](dl/minikraken_4GB_100mers_distrib.txt)
-- [Minikraken20171019 8GB 100mer distribution file](dl/minikraken_8GB_100mers_distrib.txt)
-- [Minikraken20171019 4GB 125mer distribution file](dl/minikraken_4GB_125mers_distrib.txt)
-- [Minikraken20171019 8GB 125mer distribution file](dl/minikraken_8GB_125mers_distrib.txt)
-- [Minikraken20171019 4GB 200mer distribution file](dl/minikraken_4GB_200mers_distrib.txt)
-- [Minikraken20171019 8GB 200mer distribution file](dl/minikraken_8GB_200mers_distrib.txt)
-- [MiniBracken.tgz:](dl/minibracken_files.tgz) \[5.0MB\]: Minikraken2017 4GB/8GB 75mers, 100mers,  200mers files
-- [seqid2taxid.map](dl/seqid2taxid.map) (11 MB): For Standard Kraken/Minikraken Databases built in  October 2017.
+- [Minikraken20171019 4GB 100mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken_4GB_100mers_distrib.txt)
+- [Minikraken20171019 8GB 100mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken_8GB_100mers_distrib.txt)
+- [Minikraken20171019 4GB 125mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken_4GB_125mers_distrib.txt)
+- [Minikraken20171019 8GB 125mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken_8GB_125mers_distrib.txt)
+- [Minikraken20171019 4GB 200mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken_4GB_200mers_distrib.txt)
+- [Minikraken20171019 8GB 200mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken_8GB_200mers_distrib.txt)
+- [MiniBracken.tgz:](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minibracken_files.tgz) \[5.0MB\]: Minikraken2017 4GB/8GB 75mers, 100mers,  200mers files
+- [seqid2taxid.map](ftp://ftp.ccb.jhu.edu/pub/software/bracken/seqid2taxid.map) (11 MB): For Standard Kraken/Minikraken Databases built in  October 2017.
 
 # Licensing Information
 
