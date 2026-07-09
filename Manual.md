@@ -157,7 +157,7 @@ See [File Formats](#step-1a-search-library-sequences) for the required format of
 - NCBI Taxonomy ID
 - Scientific Name - Indented (2 spaces per level)
 
-Note: The Kraken report format is specified in more detail in the [Kraken README](/software/kraken/dl/README)
+Note: The Kraken report format is specified in more detail in the [Kraken README](https://github.com/dpuiu/kraken/wiki/Manual)
 
 **Kraken Counts File Format:**  
 (generate_kmer_distribution.py input file; tab-delimited columns)
