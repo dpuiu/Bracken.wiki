@@ -16,10 +16,10 @@ sample contains two or more near-identical species.
 different depending on the version of Kraken used. If you use Kraken 1 defaults, specify 31 as the
 kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.  
   
-[Kraken 1's Website](https://github.com/dpuiu/kraken/)  
-[Kraken 2's Website](https://github.com/dpuiu/kraken2/)  
+[Kraken 1's Website](https://github.com/dpuiu/kraken/wiki)  
+[Kraken 2's Website](https://github.com/dpuiu/kraken2/wiki)  
 [Kraken 2/Bracken Pre-Built Databases](https://benlangmead.github.io/aws-indexes/k2)  
-[KrakenTools Website](https://github.com/dpuiu/KrakenTools/)
+[KrakenTools Website](https://github.com/dpuiu/KrakenTools/wiki)
 
   
 # News
@@ -42,7 +42,7 @@ kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.
 - **04/10/2019 - MiniKraken2 Bracken files UPDATE**  
   From today on, all 100mer, 150mer, and 200mer Bracken files will no longer be linked directly on
   this page. Instead, Bracken files will be included in the minikraken2 database download found on
-  the [Kraken 2 Website](/software/kraken2)
+  the [Kraken 2 Website](https://github.com/dpuiu/KrakenTools/wiki)
 - **11/02/2018 - MiniKraken2 Bracken files released**  
   As part of the Kraken2 and MiniKraken2 release, we are also releasing pre-built Bracken files that
   are compatible with MiniKraken2. See [Downloads](#downloads-and-links) for download links and details.
