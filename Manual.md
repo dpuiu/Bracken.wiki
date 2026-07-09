@@ -1,4 +1,6 @@
-# Installation
+# Bracken<br>Bayesian Reestimation of Abundance with Kraken
+
+## Installation
 
 The `install_bracken.sh` script is provided to ensure all scripts can be run as described. To use
 this script, run:
@@ -10,7 +12,7 @@ must also run:
 
 `cd src/ && make`
 
-# Bracken Overview
+## Bracken Overview
 
 Prior to calculating abundance for a given sample, the user must:
 
@@ -27,7 +29,7 @@ The remaining steps required for abundance estimation are:
 2.  [Step 2b: Generate a Kraken Report file](#step-2-kraken-classification-report)
 3.  [Step 3: Run Bracken/est_abundance.py](#step-3-bracken-abundance-estimation)
 
-# Step 0: Build a Kraken Database
+## Step 0: Build a Kraken Database
 
 Bracken is compatible with Kraken 1.0 or Kraken 2.0. The basic commands for building a database are:
 
@@ -43,7 +45,7 @@ found at the following:
 - [Kraken 1.0 Github Page](https://github.com/DerrickWood/kraken/)
 - [Kraken 2.0 Github Page](https://github.com/DerrickWood/kraken2/)
 
-# Step 1: Bracken-build
+## Step 1: Bracken-build
 
 Bracken relies on bayesian probabilities that derive from knowledge about the Kraken classification
 of each read-length kmer from all genomes within the Kraken database. Therefore, prior to abundance
@@ -76,7 +78,7 @@ bracken/bracken-build scripts cannot accept the long format for options at the m
     
 - \${THREADS} = number of threads to use for parallel processing of the library files.
 
-# Step 1a: Search all library input sequences against the database
+## Step 1a: Search all library input sequences against the database
 
 using:
 
@@ -84,19 +86,19 @@ using:
 
 `kraken2 --db=${KRAKEN2_DB} --threads=10 <( find -L ${KRAKEN_DB}/library \( -name "*.fna" -o -name "*.fasta" -o -name "*.fa" \) -exec cat {} + ) > database.kraken `
 
-# Step 1b: Compute the classifications for each perfect read 
+## Step 1b: Compute the classifications for each perfect read 
 
 of \${READ_LENGTH} base pairs from one of the input sequences.
 
 `./kmer2read_distr --seqid2taxid ${KRAKEN_DB}/seqid2taxid.map --taxonomy ${KRAKEN_DB}/taxonomy --kraken database.kraken --output database${READ_LEN}mers.kraken -k ${KMER_LEN} -l ${READ_LEN} -t ${THREADS} `
 
-# Step 1c: Generate kmer distribution file 
+## Step 1c: Generate kmer distribution file 
 
 from the
 
 `python generate_kmer_distribution.py -i database${READ_LEN}mers.kraken; -o database${READ_LEN}mers.kmer_distrib`
 
-# Step 2: Kraken-Classify a Sample AND Generate a Report File
+## Step 2: Kraken-Classify a Sample AND Generate a Report File
 
 Bracken is compatible with Kraken 1.0 or Kraken 2.0.  
 The basic commands for classification and report generation for Kraken 1.0 are:
@@ -110,7 +112,7 @@ Kraken 2.0 combines report generation into the main classification command with 
 
 `kraken2 --db=${KRAKEN2_DB} --threads ${THREADS} --report ${SAMPLE}.kreport2 ${SAMPLE} > ${SAMPLE}.kraken2 `
 
-# Step 3: Bracken Abundance Estimation
+## Step 3: Bracken Abundance Estimation
 
 Bracken can be run using either the `bracken` shell script or the `est_abundance` python script. The
 shell script will check that the database contains all necessary files. The python script requires
@@ -145,7 +147,7 @@ See [File Formats](#step-1a-search-library-sequences) for the required format of
 
 *Note: This script is not multi-threaded.*
 
-# File Formats
+## File Formats
 
 **Kraken Report File Format:**  
 (bracken input file; tab-delimited columns)

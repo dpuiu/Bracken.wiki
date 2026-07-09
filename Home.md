@@ -1,4 +1,6 @@
-# About Bracken
+# Bracken<br>Bayesian Reestimation of Abundance with Kraken
+
+## About Bracken
 
 Bracken (Bayesian Reestimation of Abundance with KrakEN) is a highly accurate statistical method
 that computes the abundance of species in DNA sequences from a metagenomics sample. Bracken uses the
@@ -22,7 +24,7 @@ kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.
 [KrakenTools Website](https://github.com/dpuiu/KrakenTools/wiki)
 
   
-# News
+## News
 
 - **10/2022 - Kraken protocol paper published**  
   The Kraken protocol paper for Kraken 2, Bracken, and KrakenTools is published online in 
@@ -78,7 +80,7 @@ kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.
   First public release of Bracken
 
   
-# Publications
+## Publications
 
 Lu J, Breitwieser FP, Thielen P, Salzberg SL. (2017) 
 [**Bracken: estimating species abundance in metagenomics data**](https://peerj.com/articles/cs-104/). 
@@ -91,7 +93,7 @@ Lu J, Rincon N, Wood DE, Breitwieser FP, Pockrandt C, Langmead B, Salzberg SL, S
 [**Metagenome analysis using the Kraken software suite.**](https://www.nature.com/articles/s41596-022-00738-y). 
 *Nature Protocols*doi:10.1038/s41596-022-00738-y
 
-# Downloads and Links
+## Downloads and Links
 
 - [Source](https://github.com/jenniferlu717/Bracken/archive/v2.7.tar.gz) (147 KB): Bracken's source
   code and README. The current version of Bracken is v2.7.0 (released June 2, 2022).
@@ -104,7 +106,7 @@ the minikraken database downloads themselves and will no longer be linked below.
 databases downloaded prior to this date, feel free to continue using these download links
 
   
-## MiniKraken Bracken Files for Kraken 2
+### MiniKraken Bracken Files for Kraken 2
 
 Two MiniKraken databases were released on November 2nd, 2018, representing pre-built 8GB Kraken 2
 databases:  
@@ -124,7 +126,7 @@ distribution files corresponding to each MiniKraken2 database.
   - [MiniKraken2_v2_8GB 150mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken2_v2/database150mers.kmer_distrib)
   - [MiniKraken2_v2_8GB 200mer distribution file](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minikraken2_v2/database200mers.kmer_distrib)
 
-## MiniKraken Bracken Files for Kraken 1
+### MiniKraken Bracken Files for Kraken 1
 
 Minikraken is a pre-built Kraken database of Refseq
 bacterial/archaeal/viral genomes. Two updated minikraken databases were released on October 19th,
@@ -142,13 +144,13 @@ minikraken 4GB and 8GB databases:
 - [MiniBracken.tgz:](ftp://ftp.ccb.jhu.edu/pub/software/bracken/minibracken_files.tgz) \[5.0MB\]: Minikraken2017 4GB/8GB 75mers, 100mers,  200mers files
 - [seqid2taxid.map](ftp://ftp.ccb.jhu.edu/pub/software/bracken/seqid2taxid.map) (11 MB): For Standard Kraken/Minikraken Databases built in  October 2017.
 
-# Licensing Information
+## Licensing Information
 
 Bracken is open source, licensed under 
 [GNU General Public License version 3 (GPLv3)](http://opensource.org/licenses/GPL-3.0).
 
   
-# Authors/Contributors
+## Authors/Contributors
 
 Jennifer Lu ()  
 Florian Breitwieser  
