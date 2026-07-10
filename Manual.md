@@ -41,7 +41,7 @@ For this step, it is assumed that \${KRAKEN_DB} contains both a library folder (
 database sequences) and a taxonomy folder Additional details for building a Kraken database can be
 found at the following:
 
-- [Kraken Website](https://github.com/dpuiu/kraken/wiki)
+- [Kraken Website](https://github.com/DerrickWood/kraken/wiki)
 - [Kraken 1.0 Github Page](https://github.com/DerrickWood/kraken/)
 - [Kraken 2.0 Github Page](https://github.com/DerrickWood/kraken2/)
 
@@ -159,7 +159,7 @@ See [File Formats](#step-1a-search-library-sequences) for the required format of
 - NCBI Taxonomy ID
 - Scientific Name - Indented (2 spaces per level)
 
-Note: The Kraken report format is specified in more detail in the [Kraken README](https://github.com/dpuiu/kraken/wiki/Manual)
+Note: The Kraken report format is specified in more detail in the [Kraken README](https://github.com/DerrickWood/kraken/wiki/Manual)
 
 **Kraken Counts File Format:**  
 (generate_kmer_distribution.py input file; tab-delimited columns)

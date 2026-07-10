@@ -6,7 +6,7 @@ Bracken (Bayesian Reestimation of Abundance with KrakEN) is a highly accurate st
 that computes the abundance of species in DNA sequences from a metagenomics sample. Bracken uses the
 taxonomy labels assigned by Kraken, a highly accurate metagenomics classification algorithm, to
 estimate the number of reads originating from each species present in a sample.
-[Kraken](https://github.com/dpuiu/kraken/wiki) classifies reads to the best matching location in the
+[Kraken](https://github.com/DerrickWood/kraken/wiki) classifies reads to the best matching location in the
 taxonomic tree, but does not estimate abundances of species. We use the Kraken database itself to
 derive probabilities that describe how much sequence from each genome is identical to other genomes
 in the database, and combine this information with the assignments for a particular sample to
@@ -18,10 +18,10 @@ sample contains two or more near-identical species.
 different depending on the version of Kraken used. If you use Kraken 1 defaults, specify 31 as the
 kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.  
   
-[Kraken 1's Website](https://github.com/dpuiu/kraken/wiki)  
-[Kraken 2's Website](https://github.com/dpuiu/kraken2/wiki)  
+[Kraken 1's Website](https://github.com/DerrickWood/kraken/wiki)  
+[Kraken 2's Website](https://github.com/DerrickWood/kraken2/wiki)  
 [Kraken 2/Bracken Pre-Built Databases](https://benlangmead.github.io/aws-indexes/k2)  
-[KrakenTools Website](https://github.com/dpuiu/KrakenTools/wiki)
+[KrakenTools Website](https://github.com/jenniferlu717/KrakenTools/wiki)
 
   
 ## News
@@ -44,7 +44,7 @@ kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.
 - **04/10/2019 - MiniKraken2 Bracken files UPDATE**  
   From today on, all 100mer, 150mer, and 200mer Bracken files will no longer be linked directly on
   this page. Instead, Bracken files will be included in the minikraken2 database download found on
-  the [Kraken 2 Website](https://github.com/dpuiu/KrakenTools/wiki)
+  the [Kraken 2 Website](https://github.com/jenniferlu717/KrakenTools/wiki)
 - **11/02/2018 - MiniKraken2 Bracken files released**  
   As part of the Kraken2 and MiniKraken2 release, we are also releasing pre-built Bracken files that
   are compatible with MiniKraken2. See [Downloads](#downloads-and-links) for download links and details.
@@ -53,7 +53,7 @@ kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.
   all Bracken steps. bracken-build is used to generate files for the database while bracken itself
   performs the abundance estimation for a given sample. The README.md file describes how to run
     
-  The [Bracken Manual](https://github.com/dpuiu/Bracken/wiki/manual) has been
+  The [Bracken Manual](https://github.com/jenniferlu717/Bracken/wiki/manual) has been
   updated to describe how to run Bracken using the new shell scripts.
 - **09/07/2018 - kmer2read_distr files to replace count-kmer-abundances.pl**  
   A new set of C++ scripts is provided in place of the count-kmer-abundances.pl script to provide
@@ -61,7 +61,7 @@ kmer length. If you use Kraken 2 defaults, specify 35 as the kmer length.
   remain the same. See the github README.md for the updated steps/command lines.
 - **11/1/2017 - Minikraken2017 Bracken files released**  
   As part of the release Kraken v1.0 and minikraken updates, \[see
-  [Kraken](https://github.com/dpuiu/kraken/wiki)\], we are also releasing a few pre-built kmer
+  [Kraken](https://github.com/DerrickWood/kraken/wiki)\], we are also releasing a few pre-built kmer
   distribution files that compatible with the released minikraken databases. See
   [Downloads](#downloads-and-links) for download links and details.
 - **1/02/2017 - Bracken paper published**  
@@ -113,7 +113,7 @@ databases:
 **MiniKraken2_v1_8GB** represents Refseq bacteria/archaea/viral libraries  
 **MiniKraken2_v2_8GB** represents Refseq bacteria/archaea/viral libraries **AND** the GRCh38 human
 genome.  
-For more information, see [Kraken 2's Website.](https://github.com/dpuiu/kraken2/wiki) To allow
+For more information, see [Kraken 2's Website.](https://github.com/DerrickWood/kraken2/wiki) To allow
 minikraken users to also analyze their datasets using Bracken, we provide here Bracken kmer
 distribution files corresponding to each MiniKraken2 database.  
 
@@ -130,7 +130,7 @@ distribution files corresponding to each MiniKraken2 database.
 
 Minikraken is a pre-built Kraken database of Refseq
 bacterial/archaeal/viral genomes. Two updated minikraken databases were released on October 19th,
-2017. For more information about minikraken, see [Kraken's Website](https://github.com/dpuiu/kraken/wiki). 
+2017. For more information about minikraken, see [Kraken's Website](https://github.com/DerrickWood/kraken/wiki). 
 To allow minikraken users to also analyze their
 datasets using Bracken, we provide here Bracken kmer distribution files corresponding to the
 minikraken 4GB and 8GB databases:
@@ -152,12 +152,12 @@ Bracken is open source, licensed under
   
 ## Authors/Contributors
 
-Jennifer Lu ()  
+Jennifer Lu [jlu26@jhmi.edu](jlu26@jhmi.edu)  
 Florian Breitwieser  
 Steven Salzberg  
   
 For technical issues, bug reports, and code contributions, please use 
 [Bracken's GitHub repository](http://github.com/jenniferlu717/Bracken).  
-For other questions/concerns regarding Bracken, contact us at:
+For other questions/concerns regarding Bracken, contact us at: [jlu26@jhmi.edu](jlu26@jhmi.edu)
 
 *Page Updated: 2019/08/07*
